@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Developers</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#d9d9d9;
+    font-family: Georgia, serif;
+    text-align:center;
+    color:#2d1f14;
+}
+
+/* Heading */
+h1{
+    font-size:40px;
+    margin-top:40px;
+    letter-spacing:2px;
+}
+
+/* Subtitle */
+.subtitle{
+    font-size:20px;
+    margin-bottom:50px;
+}
+
+/* Developer Row */
+.developer-row{
+    display:flex;
+    justify-content:center;
+    gap:60px;
+    margin-bottom:60px;
+}
+
+/* Card */
+.dev-card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+    width:300px;
+    transition:transform 0.3s;
+}
+
+/* Hover Effect */
+.dev-card:hover{
+    transform:translateY(-10px);
+}
+
+/* Image */
+.dev-card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+
+    clip-path: polygon(
+        0% 35%, 10% 15%, 25% 5%, 50% 0%, 
+        75% 5%, 90% 15%, 100% 35%, 
+        100% 75%, 90% 95%, 75% 100%, 
+        25% 100%, 10% 95%, 0% 75%
+    );
+}
+
+/* Developer Name */
+.dev-card h3{
+    font-size:22px;
+    margin-top:20px;
+    font-weight:normal;
+}
+
+</style>
+</style>
+
+
+<style>
+    body{
+        margin: 0;
+        font-family: Arial,helevtica,sans-serif;
+    }
+
+    .topnav{
+        overflow: hidden;
+        background-color: #FFF8E1;
+    }
+
+    .topnav a{
+        float: left;
+        display: block;
+        color: #4E342E;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+        font-size: 17px;
+    }
+
+    .topnav a:hover{
+        background-color: #D6EAF8;
+        color: black;
+    }
+
+    .topnav a.active{
+        background-color: #FFF8E1;
+        color: black;
+    }
+
+    .topnav .icon{
+        display: none;
+    }
+
+    
+    
+    @media screen and (max-width: 600px) {
+        .topnav a:not(:first-child) {
+            display: none;
+        }
+        .topnav a.icon{
+            float: right;
+            display: block;
+        }
+    }
+
+    @media screen and (max-width: 600px) {
+        .topnav.responsive {
+            position: relative;
+        }
+
+        .topnav.responsive .icon{
+            position: absolute;
+            right: 0;
+            top: 0;
+        }
+
+        .topnav.responsive a{
+            float: none;
+            display: block;
+            text-align: left;
+        }
+    }
+   </style>
+</head>
+
+<div align="center">
+    <img src="images\shreeganeshdairylogo.jpeg"
+         width="100" height="100" alt="Logo">
+</div>
+
+<h2 align="center">Shree Ganesh Dairy Farm</h2>
+       
+    <div class="topnav" id="myTopnav">
+        <a href="index.html" class="active">Home</a>
+        <a href="aboutus.html">About us</a>
+	<a href="product.html">Product</a>
+	<a href="order.html">Order</a>
+	<a href="quality.html">Quality</a>
+        <a href="collection.html">collection</a>
+        <a href="membership.html">Membership</a>
+        <a href="process.html">Process</a>
+        <a href="gallery.html">Gallery</a>
+	<a href="https://shreeganeshdairyfarm.blogspot.com/">Blog</a>
+        <a href="contact.html">Contact</a>
+	<a href="developer.html">Developer</a>
+	<a href="admin.html">admin</a>
+	<a href="faqsample.html">FAQ</a>
+
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>
+<body>
+
+<h1>OUR DEVELOPERS</h1>
+
+<div class="subtitle">
+Shree Ganesh Dairy Farm Project Developed by<br>
+<b>Maharshi Karve Mahila Mahavidyalaya Satara's</b><br>
+Developer Team 2026
+</div>
+
+<div class="developer-row">
+
+<div class="dev-card">
+<img src="images/developer1.jpg" alt="">
+<h3><b>Sanika Yadav</b></h3>
+</div>
+
+<div class="dev-card">
+<img src="images/developer2.jpg" alt="">
+<h3><b>Anjushri Pawar</b></h3>
+</div>
+
+<div class="dev-card">
+<img src="images/developer3.jpg" alt="">
+<h3><b>Vaishnavi Nipane</b></h3>
+</div>
+
+</div>
+
+<script>
+        function myFunction(){
+            var x = document.getElementById("myTopnav");
+
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+
+</body>
+</html>

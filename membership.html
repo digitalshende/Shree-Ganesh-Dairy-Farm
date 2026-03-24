@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shree Ganesh Dairy Farm - Membership</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="responsivefooter.css"/>
+<style>
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background:#f4f9f4;
+    margin:0;
+    padding:0;
+}
+
+.container{
+    max-width:600px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#006600;
+}
+
+input, select, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+button{
+    margin-top:15px;
+    padding:12px;
+    width:100%;
+    border:none;
+    background:#009933;
+    color:white;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#007a29;
+}
+
+#msg{
+    margin-top:15px;
+    text-align:center;
+    color:green;
+}
+</style>
+<style>
+body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f9f4;
+
+            /* IMPORTANT FOR SCROLL */
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+
+        /* Header */
+        header {
+            background-color: #FFFACD;
+            color: black;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Top Navigation */
+        .topnav {
+            overflow: hidden;
+            background-color: #FFF8E1;
+        }
+
+        .topnav a {
+            float: left;
+            display: block;
+            color: #4E342E;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        .topnav a:hover {
+            background-color: #D6EAF8;
+            color: black;
+        }
+
+        .topnav .icon {
+            display: none;
+        }
+
+        /* Responsive */
+        @media screen and (max-width: 600px) {
+            .topnav a:not(:first-child) {
+                display: none;
+            }
+
+            .topnav a.icon {
+                float: right;
+                display: block;
+            }
+
+            .topnav.responsive a {
+                float: none;
+                display: block;
+                text-align: left;
+            }
+        }
+
+        /* Products Section */
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        /* Product Card */
+        .card {
+            background: white;
+            width: 220px;
+            margin: 15px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #607073;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+<div align="center">
+    <img src="images\shreeganeshdairylogo.jpeg"
+         width="100" height="100" alt="Logo">
+</div>
+
+<div class="topnav" id="myTopnav">
+        <a href="index.html" class="active">Home</a>
+        <a href="aboutus.html">About us</a>
+	<a href="product.html">Product</a>
+	<a href="order.html">Order</a>
+	<a href="quality.html">Quality</a>
+        <a href="collection.html">collection</a>
+        <a href="membership.html">Membership</a>
+        <a href="process.html">Process</a>
+        <a href="gallery.html">Gallery</a>
+	<a href="https://shreeganeshdairyfarm.blogspot.com/">Blog</a>
+        <a href="contact.html">Contact</a>
+	<a href="admin.html">admin</a>
+	<a href="faqsample.html">FAQ</a>
+
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>	
+
+<div class="container">
+
+<h2>Shree Ganesh Dairy Farm</h2>
+
+<form id="membershipForm">
+
+<input type="text" id="fullName" placeholder="Full Name" required>
+<input type="tel" id="mobile" placeholder="Mobile Number" required>
+<textarea id="address" placeholder="Address" required></textarea>
+
+<select id="animalType" required>
+<option value="">Select Animal</option>
+<option>Cow</option>
+<option>Buffalo</option>
+<option>Both</option>
+</select>
+
+<input type="number" id="animalCount" placeholder="Number of Animals" required>
+<input type="number" id="milkPerDay" placeholder="Milk Per Day (Liters)" required>
+
+<select id="collectionTime" required>
+<option value="">Collection Time</option>
+<option>Morning</option>
+<option>Evening</option>
+<option>Both</option>
+</select>
+
+<input type="text" id="bankAccount" placeholder="Bank Account Number" required>
+<input type="text" id="ifsc" placeholder="IFSC Code" required>
+
+<button type="submit">Submit Membership</button>
+
+</form>
+
+<p id="msg"></p>
+
+</div>
+
+<!-- Footer -->
+<footer>
+    <div class="content">
+        <div class="top">
+            <div class="logo-details">
+   
+                <span>Shree Ganesh Dairy Farm</span>
+            </div>
+
+            <div class="media-icons">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        
+        <div class="link-boxes">
+            <ul class="box">
+                <li class="link_name">Home</li>
+                <li><a href="index.html">key points</a></li>
+                <li><a href="developer.html">Developer</a></li>
+            </ul>
+
+            <ul class="box">
+                <li class="link_name">Services</li>
+                <li><a href="collection.html">Milk Collection</a></li>
+                <li><a href="product.html">Provide Fresh Product</a></li>
+            </ul>
+
+            <ul class="box">
+                <li class="link_name">Product</li>
+                <li><a href="product.html">Milk</a></li>
+                <li><a href="product.html">Butter</a></li>
+                <li><a href="product.html">Cheese</a></li>
+                <li><a href="product.html">Ghee</a></li>
+            </ul>
+
+
+            
+        </div>
+    </div>
+
+    <div class="bottom-details">
+        <div class="bottom_text">
+            <span class="copyright_text">
+                Copyright © 2026 <B>Prakash Nawadkar</B>. All rights reserved
+            </span>
+            <span class="policy_terms">
+                <B>Privacy policy</B>
+                <B>Terms & condition</B>
+            </span>
+        </div>
+    </div>
+ 
+</footer>
+
+<script type="module">
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, addDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+// Your Firebase Configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyAhrPmzNJ5DC_Y36Cr9NSDiYKG4IXCNsjg",
+  authDomain: "shree-ganesh-dairy-farm.firebaseapp.com",
+  projectId: "shree-ganesh-dairy-farm",
+  storageBucket: "shree-ganesh-dairy-farm.firebasestorage.app",
+  messagingSenderId: "19163908932",
+  appId: "1:19163908932:web:203c27a316721d4863e511"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+// Form Submit
+document.getElementById("membershipForm")
+.addEventListener("submit", async function(e){
+
+e.preventDefault();
+
+try {
+
+await addDoc(collection(db, "memberships"), {
+    fullName: document.getElementById("fullName").value,
+    mobile: document.getElementById("mobile").value,
+    address: document.getElementById("address").value,
+    animalType: document.getElementById("animalType").value,
+    animalCount: document.getElementById("animalCount").value,
+    milkPerDay: document.getElementById("milkPerDay").value,
+    collectionTime: document.getElementById("collectionTime").value,
+    bankAccount: document.getElementById("bankAccount").value,
+    ifsc: document.getElementById("ifsc").value,
+    createdAt: new Date()
+});
+
+document.getElementById("msg").innerHTML = "✅ Membership Submitted Successfully!";
+this.reset();
+
+} catch(error){
+alert(error.message);
+}
+
+});
+
+</script>
+
+<script>
+        function myFunction(){
+            var x = document.getElementById("myTopnav");
+
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+
+</body>
+</html>

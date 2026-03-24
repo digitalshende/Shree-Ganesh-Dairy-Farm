@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Milk Entry Form</title>
+
+<style>
+body{
+font-family: Arial;
+background:#f4f4f4;
+padding:40px;
+}
+
+h2{
+text-align:center;
+color:#0b3d0b;
+}
+
+form{
+width:60%;
+margin:auto;
+background:white;
+padding:20px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+input,select{
+width:95%;
+padding:10px;
+margin:8px;
+}
+
+button{
+padding:10px 20px;
+background:#0b3d0b;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+#successMsg{
+text-align:center;
+color:green;
+margin-top:15px;
+font-weight:bold;
+display:none;
+}
+</style>
+</head>
+
+<body>
+
+<h2>🥛 Milk Entry Form</h2>
+
+<form id="milkForm">
+
+<input type="text" id="name" placeholder="Customer Name" required>
+
+<input type="date" id="date" required>
+
+<input type="text" id="day" placeholder="Day" required>
+
+<input type="number" id="quantity" placeholder="Milk Quantity (L)" required>
+
+<input type="number" id="rate" placeholder="Rate ₹/Liter" required>
+
+<select id="timing">
+<option>Morning (6 AM - 9 AM)</option>
+<option>Evening (4 PM - 7 PM)</option>
+</select>
+
+<button type="submit">Save Record</button>
+
+</form>
+
+<p id="successMsg">✅ Your data has been successfully submitted.</p>
+
+<script>
+
+document.getElementById("milkForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+let record={
+name:document.getElementById("name").value,
+date:document.getElementById("date").value,
+day:document.getElementById("day").value,
+quantity:document.getElementById("quantity").value,
+rate:document.getElementById("rate").value,
+timing:document.getElementById("timing").value
+};
+
+let data=JSON.parse(localStorage.getItem("milkRecords"))||[];
+
+data.push(record);
+
+localStorage.setItem("milkRecords",JSON.stringify(data));
+
+document.getElementById("successMsg").style.display="block";
+
+document.getElementById("milkForm").reset();
+
+});
+
+</script>
+
+</body>
+</html>

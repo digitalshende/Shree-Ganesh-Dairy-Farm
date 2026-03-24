@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel - Membership Data</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f4f9ff;
+margin:0;
+padding:20px;
+}
+
+h2{
+text-align:center;
+color:#006600;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+th,td{
+padding:10px;
+border:1px solid #ccc;
+text-align:center;
+}
+
+th{
+background:#009933;
+color:white;
+}
+
+tr:hover{
+background:#f1f1f1;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>Shree Ganesh Dairy Farm - Membership Admin Panel</h2>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Name</th>
+<th>Mobile</th>
+<th>Address</th>
+<th>Animal</th>
+<th>No. Animals</th>
+<th>Milk Per Day</th>
+<th>Collection Time</th>
+<th>Bank Account</th>
+<th>IFSC</th>
+</tr>
+
+</thead>
+
+<tbody id="memberTable">
+
+</tbody>
+
+</table>
+
+
+<script type="module">
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, collection, getDocs } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAhrPmzNJ5DC_Y36Cr9NSDiYKG4IXCNsjg",
+  authDomain: "shree-ganesh-dairy-farm.firebaseapp.com",
+  projectId: "shree-ganesh-dairy-farm",
+  storageBucket: "shree-ganesh-dairy-farm.firebasestorage.app",
+  messagingSenderId: "19163908932",
+  appId: "1:19163908932:web:203c27a316721d4863e511"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+async function loadMembers(){
+
+const querySnapshot = await getDocs(collection(db,"memberships"));
+
+const table = document.getElementById("memberTable");
+
+querySnapshot.forEach((doc)=>{
+
+const data = doc.data();
+
+table.innerHTML += `
+
+<tr>
+
+<td>${data.fullName}</td>
+<td>${data.mobile}</td>
+<td>${data.address}</td>
+<td>${data.animalType}</td>
+<td>${data.animalCount}</td>
+<td>${data.milkPerDay}</td>
+<td>${data.collectionTime}</td>
+<td>${data.bankAccount}</td>
+<td>${data.ifsc}</td>
+
+</tr>
+
+`;
+
+});
+
+}
+
+loadMembers();
+
+</script>
+
+</body>
+</html>
